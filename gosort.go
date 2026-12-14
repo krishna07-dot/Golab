@@ -1,6 +1,6 @@
 // KRISHNAPRIYA KIZHAKKOOTGOPALAKRISHNAN 241ADB174
-// Resources used: ChatGPT (AI assistance with Go implementation, goroutines,
-// WaitGroup, merging and parsing). Conversation link: ADD YOUR CHATGPT SHARE URL.
+// Resources used: ChatGPT 
+// WaitGroup, merging and parsing). Conversation link: https://chatgpt.com/share/6b204353-88c8-83eb-97ee-aa35d70aa894
 
 package main
 
